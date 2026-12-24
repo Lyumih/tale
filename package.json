@@ -1,6 +1,6 @@
 {
   "name": "tale_app",
-  "version": "0.0.20261223144443",
+  "version": "0.0.20261224144504",
   "exports": {
     "node": {
       "import": "./node.mjs",
